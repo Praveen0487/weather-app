@@ -1,0 +1,37 @@
+body {
+  font-family: Arial;
+  background: #dbeafe;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.weather-box {
+  margin-top: 80px;
+  padding: 20px;
+  width: 350px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.weather-box input {
+  width: 80%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.weather-box button {
+  padding: 10px 20px;
+  background: #2563eb;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.result {
+  margin-top: 20px;
+  font-size: 18px;
+}
